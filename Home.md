@@ -1,0 +1,2 @@
+Welcome to the Seguranca-em-Rede wiki!
+Esse conteúdo é relacionado ao Curso de Segurança de redes da Alura, onde procurei colocar tópicos e informações importantes sobre o contexto, para meu melhor aprendizado e de certa forma demonstrar a qualidade do curso para aqueles que tem interesse em participar comunidade de alunos Alura.
